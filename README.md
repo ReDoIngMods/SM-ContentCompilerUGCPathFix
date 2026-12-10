@@ -1,5 +1,8 @@
 # SM-ContentCompilerUGCPathFix
 
+> [!NOTE]
+> This repository (the analysis of `ContentCompiler.exe`, the code, and this README) was made entirely by Claude Sonnet 5.5.
+
 A DLL mod for Scrap Mechanic's `ContentCompiler.exe` that makes `--ugc` pick the mod in the directory you passed instead of another mod whose directory name is a prefix of it.
 
 ## The problem
@@ -37,7 +40,3 @@ The patch has to be applied before `ContentCompiler.exe` resolves `--ugc`, which
 ## Building
 
 Open `SM-ContentCompilerUGCPathFix.slnx` in Visual Studio (v145 toolset), select `Release | x64` and build.
-
-## AI disclosure
-
-This repository (the analysis of `ContentCompiler.exe`, the code, and this README) was made entirely by Claude Sonnet 5.5.
