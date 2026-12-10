@@ -24,7 +24,7 @@ The patch has to be applied before `ContentCompiler.exe` resolves `--ugc`, which
 
 **VeraLoader**
 
-1. Install VeraLoader (`version.dll` in `Steam/steamapps/common/Scrap Mechanic/Release`).
+1. Install [VeraLoader](https://github.com/VeraDev0/VeraLoader) (`version.dll` in `Steam/steamapps/common/Scrap Mechanic/Release`).
 2. Download the latest release of `SM-ContentCompilerUGCPathFix.dll` from the Releases page of this repository.
 3. Move it to `Release/DLLModules/ContentCompiler/`.
 4. Run `ContentCompiler.exe --ugc "<path to your mod>"`.
@@ -37,3 +37,7 @@ The patch has to be applied before `ContentCompiler.exe` resolves `--ugc`, which
 ## Building
 
 Open `SM-ContentCompilerUGCPathFix.slnx` in Visual Studio (v145 toolset), select `Release | x64` and build.
+
+## AI disclosure
+
+This repository (the analysis of `ContentCompiler.exe`, the code, and this README) was made entirely by Claude Sonnet 5.5.
