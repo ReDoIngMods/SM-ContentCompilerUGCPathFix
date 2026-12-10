@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SM-ContentCompilerUGCPathFix/SM-ContentCompilerUGCPathFix.vcxproj" Id="b7a4e2d1-5c3f-4a86-9d0e-2f61c8a7e3b5" />
+</Solution>
