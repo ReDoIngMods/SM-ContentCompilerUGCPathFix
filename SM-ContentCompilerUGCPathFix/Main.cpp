@@ -4,8 +4,8 @@
 #include <cstring>
 #include <vector>
 
-// The UGC lookup returns the first UGC whose directory is a substring of the requested path, so ".../Mods/ScrapComputers"
-// also matches ".../Mods/ScrapComputers-Playtesting". It looks like this:
+// The UGC lookup returns the first UGC whose directory is a substring of the requested path, so ".../Mods/MyMod"
+// also matches ".../Mods/MyMod-Test". It looks like this:
 //
 //     call  std::string::find
 //     cmp   rax, [rbp-19h]     ; index < path.size()
